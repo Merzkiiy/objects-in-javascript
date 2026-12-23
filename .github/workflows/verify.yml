@@ -1,0 +1,16 @@
+name: Verify object exercises
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run five exercises
+        run: |
+          node homework/task1.js
+          node homework/task2.js
+          node homework/task3.js
+          node homework/task4.js
+          node homework/task5.js
